@@ -1,0 +1,50 @@
+{
+  "companion": {
+    "ok": true,
+    "tier": "gpu_16gb_plus",
+    "source": "llama",
+    "devices": [
+      {
+        "name": "AMD Radeon RX 6800 XT",
+        "backend": "Vulkan",
+        "vram_mib": 16368,
+        "free_mib": 15569,
+        "id": "Vulkan0",
+        "integrated": false
+      },
+      {
+        "name": "Intel(R) UHD Graphics 770",
+        "backend": "Vulkan",
+        "vram_mib": 49012,
+        "free_mib": 49012,
+        "id": "Vulkan1",
+        "integrated": true
+      }
+    ],
+    "selected": {
+      "name": "AMD Radeon RX 6800 XT",
+      "backend": "Vulkan",
+      "vram_mib": 16368,
+      "free_mib": 15569,
+      "id": "Vulkan0",
+      "integrated": false
+    },
+    "recommended": {
+      "mtModel": "plamo-2b",
+      "asrBackend": "qwen3_small_vulkan",
+      "ngl": 99,
+      "parallel": 4
+    }
+  },
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "13th Gen Intel(R) Core(TM) i7-13700K",
+  "logical_cpus": 24,
+  "ram_bytes": 102786674688,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "fastapi": "0.141.1",
+    "uvicorn": "0.52.4",
+    "psutil": "7.2.2",
+    "opencc-python-reimplemented": "0.1.7"
+  }
+}

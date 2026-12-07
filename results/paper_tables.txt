@@ -1,0 +1,28 @@
+google-nmt             0.8745 0.867 0.894 0.892 0.855 0.865  p2b +0.0105[+0.0079,+0.0134]  top  use 99.2 simp 0 cant 0 wall 0.31 conc 1 cloud cost None
+gpt6.1-terra-medium    0.8741 0.865 0.892 0.888 0.851 0.875  p2b +0.0101[+0.0072,+0.0129]  top -0.0005[-0.0029,+0.0020]  use 99.6 simp 0 cant 0 wall 1.97 conc 1 cloud cost None
+index-9b               0.8718 0.864 0.891 0.892 0.850 0.862  p2b +0.0078[+0.0055,+0.0102]  top -0.0028[-0.0048,-0.0006]  use 97.7 simp 22 cant 0 wall 0.87 conc 1 gpu cost None
+hy-mt2-7b              0.8716 0.868 0.889 0.889 0.850 0.862  p2b +0.0076[+0.0053,+0.0100]  top -0.0029[-0.0049,-0.0010]  use 99.1 simp 2 cant 0 wall 2.31 conc 6 gpu cost None
+opus-5.5-medium        0.8715 0.864 0.893 0.883 0.851 0.867  p2b +0.0075[+0.0047,+0.0106]  top -0.0030[-0.0053,-0.0006]  use 99.0 simp 2 cant 0 wall 2.06 conc 1 cloud cost 8.21
+gpt6-luna-max          0.8715 0.865 0.889 0.884 0.850 0.870  p2b +0.0075[+0.0047,+0.0104]  top -0.0031[-0.0052,-0.0007]  use 99.4 simp 0 cant 0 wall 2.71 conc 1 cloud cost None
+plamo-8b               0.8674 0.864 0.890 0.885 0.841 0.857  p2b +0.0034[+0.0016,+0.0052]  top -0.0071[-0.0099,-0.0046]  use 99.1 simp 0 cant 0 wall 2.04 conc 6 gpu cost None
+hy-mt3-7b              0.8667 0.862 0.887 0.881 0.847 0.857  p2b +0.0027[+0.0002,+0.0052]  top -0.0078[-0.0099,-0.0058]  use 99.2 simp 0 cant 0 wall 2.61 conc 6 gpu cost None
+translategemma-12b     0.8645 0.860 0.884 0.885 0.840 0.854  p2b +0.0006[-0.0025,+0.0036]  top -0.0100[-0.0136,-0.0069]  use 99.1 simp 5 cant 0 wall 5.33 conc 6 gpu cost None
+plamo-2b               0.8640 0.862 0.887 0.881 0.833 0.857  p2b  ref  top -0.0105[-0.0134,-0.0079]  use 99.8 simp 0 cant 0 wall 0.34 conc 1 gpu cost None
+hy-mt2                 0.8637 0.861 0.875 0.883 0.848 0.852  p2b -0.0003[-0.0028,+0.0022]  top -0.0108[-0.0133,-0.0083]  use 99.4 simp 6 cant 0 wall 0.46 conc 1 gpu cost None
+hy-mt3-1.8b            0.8592 0.858 0.879 0.874 0.837 0.848  p2b -0.0047[-0.0075,-0.0022]  top -0.0153[-0.0181,-0.0126]  use 98.9 simp 1 cant 1 wall 1.14 conc 6 gpu cost None
+hy-mt2-q4              0.8578 0.860 0.867 0.877 0.838 0.847  p2b -0.0062[-0.0086,-0.0036]  top -0.0168[-0.0196,-0.0139]  use 98.3 simp 5 cant 0 wall 1.87 conc 1 gpu cost None
+index-2b-q4            0.8571 0.840 0.878 0.876 0.836 0.856  p2b -0.0069[-0.0096,-0.0042]  top -0.0175[-0.0210,-0.0139]  use 91.8 simp 64 cant 26 wall 0.4 conc 1 gpu cost None
+plamo-0.8b             0.8560 0.857 0.882 0.874 0.817 0.850  p2b -0.0080[-0.0106,-0.0053]  top -0.0185[-0.0216,-0.0151]  use 99.7 simp 1 cant 0 wall 0.17 conc 1 gpu cost None
+haiku-5.5-xhigh        0.8544 0.843 0.870 0.862 0.839 0.858  p2b -0.0096[-0.0141,-0.0054]  top -0.0201[-0.0250,-0.0154]  use 96.5 simp 6 cant 0 wall 1.58 conc 1 cloud cost 0.34
+translategemma-4b      0.8541 0.853 0.874 0.869 0.828 0.847  p2b -0.0099[-0.0134,-0.0067]  top -0.0204[-0.0242,-0.0171]  use 99.2 simp 0 cant 0 wall 2.0 conc 6 gpu cost None
+qwen4-strata-4k        0.8489 0.848 0.850 0.857 0.833 0.857  p2b -0.0151[-0.0191,-0.0115]  top -0.0257[-0.0297,-0.0217]  use 95.5 simp 28 cant 0 wall 1.79 conc 1 gpu cost None
+lmt-0.6b               0.7927 0.787 0.803 0.783 0.745 0.845  p2b -0.0713[-0.0788,-0.0650]  top -0.0818[-0.0900,-0.0742]  use 79.7 simp 194 cant 0 wall 0.31 conc 1 gpu cost None
+mbart50-610m           0.7821 0.767 0.782 0.807 0.729 0.826  p2b -0.0819[-0.0875,-0.0763]  top -0.0924[-0.0988,-0.0860]  use 79.7 simp 195 cant 0 wall 1.39 conc 1 cpu-int8 cost None
+nllb-600m              0.7722 0.681 0.763 0.795 0.800 0.823  p2b -0.0918[-0.0980,-0.0856]  top -0.1023[-0.1089,-0.0960]  use 97.3 simp 20 cant 0 wall 1.32 conc 1 cpu-int8 cost None
+qwen3.5-0.8b           0.7561 0.800 0.716 0.705 0.738 0.820  p2b -0.1079[-0.1166,-0.0992]  top -0.1184[-0.1273,-0.1098]  use 95.1 simp 37 cant 0 wall 0.25 conc 1 gpu cost None
+m2m100-418m            0.7411 0.701 0.750 0.738 0.726 0.790  p2b -0.1229[-0.1338,-0.1125]  top -0.1335[-0.1447,-0.1230]  use 80.1 simp 192 cant 0 wall 1.0 conc 1 cpu-int8 cost None
+en-zh_TW hy-mt2-7b google-nmt [0.0007, -0.0036, 0.005]
+en-ja_JP google-nmt opus-5.5-medium [0.0008, -0.0044, 0.0061]
+en-ko_KR google-nmt index-9b [0.0003, -0.0045, 0.0044]
+en-es_MX google-nmt gpt6.1-terra-medium [0.0035, -0.0036, 0.0102]
+zh_TW-en gpt6.1-terra-medium gpt6-luna-max [0.005, 0.0015, 0.0087]

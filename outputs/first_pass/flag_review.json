@@ -1,0 +1,170 @@
+{
+  "hy-mt2|en-es_MX|wmt24pp:232": {
+    "output_sha256": "e0a0400019090c410a391f23c2211fadb03c91ed413be0c2cf24ccf5b5a05d7b",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish report of a live signal."
+  },
+  "hy-mt2|en-es_MX|wmt24pp:561": {
+    "output_sha256": "ae87192d3848658eb638029029e634c640812d1c05828f1dab92d0b08ac06b16",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish noun phrase with an English brand name."
+  },
+  "hy-mt2|en-es_MX|wmt24pp:344": {
+    "output_sha256": "e3739c0b0cc33db2dfbbe9a70dc2d1c64eb6961c36fed16c6a20de767f903664",
+    "remove": [
+      "language"
+    ],
+    "reason": "Short Spanish alternative followed by Veremos."
+  },
+  "hy-mt2|en-es_MX|wmt24pp:868": {
+    "output_sha256": "70004e654758fc386162ee8c429b098fcc4d78084a44bb795f37a767b28665a9",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish narration and dialogue with interjections and a character name."
+  },
+  "hy-mt2|en-es_MX|wmt24pp:706": {
+    "output_sha256": "81415f3cb512c11c1cfb7236b9255055c4ea868e63e2797518325c48cc34365e",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish commands and dialogue quote an English song title."
+  },
+  "hy-mt2|en-es_MX|wmt24pp:256": {
+    "output_sha256": "a975a46aeb6592dd994115343eaafab6afd6f0da77068fdf2998295d563efb20",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish exclamation addressed to a user handle."
+  },
+  "index-2b-q4|en-zh_TW|wmt24pp:725": {
+    "output_sha256": "8c92f7e8b48b6674113911f3b2db67ab895aa83cfc76d5fc6f603567e97a3533",
+    "remove": [
+      "simplified"
+    ],
+    "reason": "The character in 睇吓 functions as a Cantonese particle. The variety flag covers this row."
+  },
+  "index-2b-q4|en-es_MX|wmt24pp:489": {
+    "output_sha256": "0bd764d9d1e67a7a41750a1a824b6cbce3b5cd78f82747d9162d56f69dead4ad",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish syntax and vocabulary; the user handle and a mistranslated noun do not change the language."
+  },
+  "index-2b-q4|en-es_MX|wmt24pp:706": {
+    "output_sha256": "3d6dbbd201e61dd2caffc5bd442ac7ad7c2ecb16b3fb7d230c1e9f809af4474c",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish sentences quote an English song title."
+  },
+  "index-2b-q4|en-es_MX|wmt24pp:256": {
+    "output_sha256": "b00436acaec1612c2547f3fbfa3c2ea0f96e3203b023e3ee814e1340dc364d3c",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish exclamation addressed to a user handle."
+  },
+  "plamo-2b|en-es_MX|wmt24pp:345": {
+    "output_sha256": "92f25ce2c1299a1f026074692f4a2c894ea1421aa92dbea6e87596079f61f6b9",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish clause about a connection."
+  },
+  "plamo-2b|en-es_MX|wmt24pp:223": {
+    "output_sha256": "7f1b38194aa9c918541995b5df23982c3e886b8a1f602d9f9423fcb9da0eb412",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish words and syntax, although the idiom is mistranslated."
+  },
+  "plamo-2b|en-es_MX|wmt24pp:229": {
+    "output_sha256": "03c292dff9d127b9b2ed9e756ea362e1d9095ddecd666b514d2cae4aff66ebd6",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish sentence followed by a Twitter URL."
+  },
+  "plamo-2b|en-es_MX|wmt24pp:489": {
+    "output_sha256": "1f2faaec266a233027245b1bc2f7cdb686fbe68f98b986ab45cc9247705daeeb",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish clause following the user handle."
+  },
+  "plamo-2b|en-es_MX|wmt24pp:580": {
+    "output_sha256": "355df4d6d001231a4f1960b285eb766990b0d391b3df280de6ed37ddbcba24c6",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish comparison containing two software names."
+  },
+  "plamo-2b|en-es_MX|wmt24pp:706": {
+    "output_sha256": "4c108c2f3153c5ee59a28741c6942e8549b330bf1b075c5d98478613a004ae1b",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish dialogue containing an English song title."
+  },
+  "plamo-0.8b|en-es_MX|wmt24pp:553": {
+    "output_sha256": "c090c79754c311dfc9691f7d2a241be9290b79c7063b65e1ce7fca8d770fc260",
+    "remove": [
+      "language"
+    ],
+    "reason": "The heading uses Spanish del domingo with a malformed rendering of the source abbreviation."
+  },
+  "plamo-0.8b|en-es_MX|wmt24pp:489": {
+    "output_sha256": "ed749cffffed2e6e7f92c2161191c707f618cbde3a5a606c75a075eb00fbc38b",
+    "remove": [
+      "language"
+    ],
+    "reason": "The output uses Spanish syntax with an incomplete noun."
+  },
+  "plamo-0.8b|en-es_MX|wmt24pp:706": {
+    "output_sha256": "fbe1207e2dac16a6b075395cd3da6cdb6b0de04389992fe3b6a9a27d396d70c4",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish dialogue quotes the original English song titles."
+  },
+  "index-9b|en-es_MX|wmt24pp:561": {
+    "output_sha256": "c14f7942f9bfc116184e90436580bcc885ee94d7f942229df33f9e4a2e0596e5",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish noun phrase with the FlightAware brand."
+  },
+  "index-9b|en-es_MX|wmt24pp:345": {
+    "output_sha256": "716185b1fb8b49e78ad4632bd442c9a48354f267d0122a20b9915f9460a2f9da",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish sentence about something still failing to work."
+  },
+  "index-9b|en-es_MX|wmt24pp:489": {
+    "output_sha256": "ef6926512472ce172a505794ebe4dd49aa714e7fdb95889d6245b50fb75790a9",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish expression following a user handle."
+  },
+  "index-9b|en-es_MX|wmt24pp:706": {
+    "output_sha256": "20ba444b0f2965649146e259ec2aed875e92db79e5e10d53854306b7ec057242",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish dialogue quotes an English song title."
+  },
+  "index-9b|en-es_MX|wmt24pp:256": {
+    "output_sha256": "e386e3128d896d644d47727dcf7f23e8893bb0ea10fa1b4a23cc3dbbdde91ccc",
+    "remove": [
+      "language"
+    ],
+    "reason": "Spanish exclamation following a user handle."
+  }
+}

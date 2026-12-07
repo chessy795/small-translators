@@ -1,0 +1,10 @@
+.zenodo_draft.json
+__pycache__/
+*.pyc
+models/
+companion/
+run/
+private/
+llama/
+tmp_cc/
+tmp_cx/
