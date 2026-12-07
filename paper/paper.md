@@ -1,8 +1,8 @@
-# Small translators on a home computer: open translation models against frontier cloud models on quality, variety fidelity and speed
+# Can a home computer translate as well as the cloud? Small open translation models against frontier models on quality, regional variety and speed
 
 Peter Pang · Independent Researcher, Hong Kong · ORCID [0009-0006-5503-0604](https://orcid.org/0009-0006-5503-0604)
 
-Correspondence: via the ORCID profile above · Preprint v1.0, December 2026 · not peer reviewed
+Correspondence: via the ORCID profile above · Preprint v1.1, December 2026 · not peer reviewed
 
 Code and data are at https://github.com/chessy795/small-translators, archived at https://doi.org/10.5281/zenodo.24925484.
 

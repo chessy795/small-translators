@@ -1,6 +1,6 @@
-# Small translators on a home computer
+# Can a home computer translate as well as the cloud?
 
-Code, model outputs and scores for: Peter Pang (2026). *Small translators on a home computer: open translation models against frontier cloud models on quality, variety fidelity and speed.*
+Code, model outputs and scores for: Peter Pang (2026). *Can a home computer translate as well as the cloud? Small open translation models against frontier models on quality, regional variety and speed.*
 
 **Links**
 - Preprint (Zenodo): https://doi.org/10.5281/zenodo.24925492

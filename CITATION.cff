@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the preprint and this repository."
-title: "Small translators on a home computer: open translation models against frontier cloud models on quality, variety fidelity and speed (code and data)"
+title: "Can a home computer translate as well as the cloud? Small open translation models against frontier models on quality, regional variety and speed (code and data)"
 type: dataset
 authors:
   - family-names: Pang
     given-names: Peter
     affiliation: "Independent Researcher, Hong Kong"
     orcid: "https://orcid.org/0009-0006-5503-0604"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-07"
 doi: 10.5281/zenodo.24925484
 repository-code: "https://github.com/chessy795/small-translators"

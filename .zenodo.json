@@ -1,5 +1,5 @@
 {
- "title": "Small translators on a home computer: open translation models against frontier cloud models on quality, variety fidelity and speed (code and data)",
+ "title": "Can a home computer translate as well as the cloud? Small open translation models against frontier models on quality, regional variety and speed (code and data)",
  "upload_type": "dataset",
  "description": "<p>Code, model outputs and scores for the preprint.</p><p>Tools that translate subtitles and web pages for language learners usually send every sentence to a cloud service, although open translation models now run on a home computer, keep the text private and cost nothing per sentence. Whether a tool can rely on them depends on how much quality they give up, whether they write the variety of the language the user asked for, and how fast they run. We translated the same 1,000 segments with 23 systems. The test set held 200 English segments of news, social media, YouTube speech and fiction (WMT24++) translated into Taiwan Mandarin, Japanese, Korean and Mexican Spanish, and 200 Taiwan Mandarin news segments (NTREX-128) translated into English. The systems were 13 open translation models of 0.8 to 12 billion parameters on one consumer GPU, four cloud language models (GPT-6.1 Terra, GPT-6 Luna, Claude Opus 5.5, Claude Haiku 5.5), Google's cloud translation service, a 35B general model and four older or general small models. Under COMET-22 Google Translate (0.875) and GPT-6.1 Terra (0.874) led by 0.002 to 0.003, and two open models of 7 to 9 billion parameters (Index-Translate 9B and Hy-MT2 7B, both 0.872) could not be separated from Claude Opus 5.5 and GPT-6 Luna. PLaMo 3 Translate 2B (0.864) was about 0.010 behind the leaders and level with TranslateGemma 12B, and Claude Haiku 5.5 (0.854) had a lower mean than six open models of 2B or less. The systems differed far more in variety fidelity than in average quality. Asked for Traditional Chinese, Index-Translate 2B wrote Simplified characters in 64 of 200 outputs and Cantonese wording in 26, and its 9B sibling wrote Simplified characters in 22 while ranking among the top five by COMET. On the consumer GPU the 2B-class models translated a segment in 0.2 to 0.8 seconds and the 7B to 9B models in 0.5 to 2.6 seconds. A tool that serves speakers of a specific variety should check script and variety directly when it chooses a model, because average quality scores do not reveal these errors.</p><p>Game dialogue text is not included; only line identifiers and scores. Code is MIT; outputs, scores and flags are CC BY-SA 4.0. Source and reference segments come from WMT24++ (Apache 2.0) and NTREX-128 (CC BY-SA 4.0). See LICENSE-DATA.md.</p>",
  "creators": [
@@ -22,7 +22,7 @@
   "open models"
  ],
  "language": "eng",
- "version": "1.0.0",
+ "version": "1.1.0",
  "related_identifiers": [
   {
    "identifier": "https://github.com/chessy795/small-translators",
